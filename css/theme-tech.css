@@ -156,3 +156,13 @@ ul.about-info li{border-bottom:1px solid var(--line)}
 /* Skill chips on project cards */
 .proj-skills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
 .proj-skills .proj-skill{margin:0;padding:4px 10px;font-size:10.5px;letter-spacing:.4px;text-transform:uppercase;border-radius:999px}
+
+/* Hero fit: scene was viewport-tall but the hero section clips at 750px -> avatar cropped at chin */
+@media (min-width:768px){
+  .hv-scene{height:min(100%,750px)!important;max-height:750px}
+  .hv-cutout{object-position:50% 100%;padding-top:70px;box-sizing:border-box}
+  .hv-play,.hv-sound{top:auto!important;bottom:28px}
+}
+@media (max-width:767px){
+  .hv-play,.hv-sound{top:auto!important;bottom:14px}
+}
