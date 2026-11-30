@@ -152,3 +152,7 @@ ul.about-info li{border-bottom:1px solid var(--line)}
   border-radius:999px;padding:10px 20px;font:700 12px/1 var(--tech-font);letter-spacing:1.2px;text-transform:uppercase;
   box-shadow:0 8px 24px rgba(0,102,255,.45);transition:transform .25s,box-shadow .25s}
 .hv-play:hover{transform:translateX(-50%) translateY(-2px);box-shadow:0 12px 30px rgba(0,102,255,.6),0 0 18px rgba(0,255,255,.35)}
+
+/* Skill chips on project cards */
+.proj-skills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.proj-skills .proj-skill{margin:0;padding:4px 10px;font-size:10.5px;letter-spacing:.4px;text-transform:uppercase;border-radius:999px}
