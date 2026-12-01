@@ -166,12 +166,3 @@ ul.about-info li{border-bottom:1px solid var(--line)}
 @media (max-width:767px){
   .hv-play,.hv-sound{top:auto!important;bottom:14px}
 }
-
-/* Resume: content left, live PDF preview right */
-.resume-split .resume-right{position:relative}
-.resume-preview{position:sticky;top:90px}
-.resume-preview iframe{width:100%;aspect-ratio:210/297;border:1px solid rgba(0,255,255,.35);border-radius:10px;background:#fff;box-shadow:0 0 24px rgba(0,102,255,.25)}
-@media (max-width:991px){
-  .resume-preview{position:static;margin-top:32px}
-}
-.resume-left .col-md-6{flex:0 0 100%;max-width:100%}
