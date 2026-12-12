@@ -165,3 +165,55 @@ ul.about-info li{border-bottom:1px solid var(--line)}
 @media (max-width:767px){
   .hv-play,.hv-sound{top:auto!important;bottom:14px}
 }
+
+/* ===== Alignment & spacing pass ===== */
+/* One content edge: section rules, cards and the About card all sit on the 15px gutter */
+.row > .underline{margin-left:15px;margin-right:15px;width:calc(100% - 30px)}
+.row > h1.big-4{margin-left:auto;margin-right:auto}
+.row:has(> h1.big-4){margin-top:16px}
+#about-section .img-about{margin-left:15px;margin-right:15px;width:auto}
+
+/* Equal-height resume cards, with an odd last card centred instead of left-orphaned */
+.row:has(> .col-md-6 > .resume-wrap){justify-content:center}
+.row:has(> .col-md-6 > .resume-wrap) > .col-md-6{display:flex}
+.row:has(> .col-md-6 > .resume-wrap) .resume-wrap{width:100%}
+
+/* Section tint fades in and out instead of ending in a hard edge */
+.ftco-section:nth-of-type(even){background:linear-gradient(180deg,transparent 0,rgba(200,134,13,.045) 18%,rgba(200,134,13,.045) 82%,transparent 100%)}
+
+/* Project cards: same tag height across a row so titles line up, tidy wrapped pills, side-by-side actions */
+.proj-tag{border-radius:14px!important;line-height:1.5}
+@media (min-width:768px){
+  .proj-card > .proj-tag:first-child{min-height:46px;display:flex;align-items:center}
+}
+.proj-card .proj-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.proj-card .proj-actions .btn{margin:0}
+
+/* Counters: one card (not a card inside a card), above the animated canvas */
+#section-counter{position:relative;z-index:5}
+#section-counter .counter-wrap{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0 15px}
+#section-counter .block-18{width:100%;background:linear-gradient(160deg,#12284c,#0e2140)!important;border:1px solid var(--line)!important;border-radius:14px!important}
+
+/* Contact: long email fits its card, all four values share one size */
+.contact-info .box{padding-left:14px!important;padding-right:14px!important}
+.contact-info .box p,.contact-info .box p a{font-size:13.5px;overflow-wrap:anywhere}
+.contact-info .box h3{margin-bottom:1rem!important}
+
+/* "Have a Question?" row + footer rhythm */
+.ftco-footer{padding:3.5em 0!important}
+.ftco-footer-social{margin-top:8px}
+
+@media (max-width:767px){
+  #about-section .img-about{margin-left:0;margin-right:0;margin-bottom:36px}
+  .ftco-hireme h2{font-size:30px!important;line-height:1.25;padding:0 6px}
+  .ftco-hireme h2 span{display:inline}
+  .row:has(> h1.big-4){margin-top:8px}
+  #home-section .slider-text .one-forth{margin-top:20px!important}
+  .ftco-footer{padding:2.2em 0!important}
+  .contact-section .contact-info .box p,.contact-section .contact-info .box p a{font-size:14px!important}
+  .ftco-section h2 .btn{display:block;width:fit-content;margin:16px auto 0}
+}
+@media (min-width:768px){
+  .slider-text .one-forth .text{padding-left:0!important}
+}
+.contact-section .contact-info .box p,.contact-section .contact-info .box p a{font-size:13px!important;overflow-wrap:anywhere}
