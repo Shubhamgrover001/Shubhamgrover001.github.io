@@ -237,3 +237,19 @@ h1.big-4:before{
   color:rgba(224,165,38,.06);z-index:-1;pointer-events:none;
 }
 @media (max-width:767px){h1.big-4:before{font-size:42px}}
+
+/* Ghost words: one size, one colour, centred right behind every section heading (matches Certifications).
+   No transforms: the page's parallax script sets an inline transform on these, so centring uses width + margin instead. */
+.heading-section h1.big,.heading-section h1.big.big-2{
+  position:absolute;left:0;right:0;width:100%;text-align:center;top:37px;margin:-55px 0 0;transform:none!important;
+  font-size:110px!important;line-height:1;letter-spacing:-1px!important;font-weight:800;white-space:nowrap;
+  color:rgba(224,165,38,.06)!important;z-index:-1;pointer-events:none;
+}
+h1.big-4:before{color:rgba(224,165,38,.06)}
+.ftco-section{overflow-x:clip}
+/* About heading is left-aligned: centre its ghost behind "About Me" instead of the column */
+#about-section .heading-section h1.big{left:-52px;right:auto;width:400px}
+@media (max-width:767px){
+  .heading-section h1.big,.heading-section h1.big.big-2{font-size:42px!important;top:24px;margin-top:-21px}
+  #about-section .heading-section h1.big{left:5px;width:160px}
+}
