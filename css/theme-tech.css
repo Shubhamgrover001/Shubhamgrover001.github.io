@@ -228,3 +228,12 @@ h1.big-4:after{content:"";position:absolute;left:50%;bottom:0;width:64px;height:
 .row > .underline{display:none}
 .row:has(> h1.big-4){margin-top:28px;margin-bottom:8px}
 @media (max-width:767px){h1.big-4{font-size:28px}}
+
+/* Big faint background word behind Experience / Education / Certifications, same as Resume */
+.row:has(> h1.big-4){overflow-x:clip}
+h1.big-4:before{
+  content:attr(data-ghost);position:absolute;left:50%;top:50%;transform:translate(-50%,-52%);
+  font-size:110px;font-weight:800;line-height:1;white-space:nowrap;letter-spacing:-1px;
+  color:rgba(224,165,38,.06);z-index:-1;pointer-events:none;
+}
+@media (max-width:767px){h1.big-4:before{font-size:42px}}
