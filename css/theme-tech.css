@@ -217,3 +217,14 @@ ul.about-info li{border-bottom:1px solid var(--line)}
   .slider-text .one-forth .text{padding-left:0!important}
 }
 .contact-section .contact-info .box p,.contact-section .contact-info .box p a{font-size:13px!important;overflow-wrap:anywhere}
+
+/* Experience / Education / Certifications: real, highlighted sub-headings that match the main section titles */
+h1.big-4{
+  color:#f1f3f6!important;font-size:34px;font-weight:800;letter-spacing:-.2px;line-height:1.2;
+  transform:none!important;width:100%;text-align:center;margin:0 15px 6px!important;padding-bottom:14px;position:relative;
+}
+h1.big-4:after{content:"";position:absolute;left:50%;bottom:0;width:64px;height:4px;border-radius:4px;transform:translateX(-50%);
+  background:linear-gradient(90deg,var(--tech-blue),var(--tech-cyan))}
+.row > .underline{display:none}
+.row:has(> h1.big-4){margin-top:28px;margin-bottom:8px}
+@media (max-width:767px){h1.big-4{font-size:28px}}
