@@ -115,3 +115,22 @@
     }
   });
 })();
+
+/* Mobile nav: close the open menu first, then scroll, so the target is measured with the menu closed (the template
+   measured it open, never closed the menu, and overshot the section). Capture phase runs before main.js's handler. */
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('#ftco-nav a[href^="#"]');
+    if (!a) return;
+    var nav = document.getElementById('ftco-nav');
+    if (!nav || !nav.classList.contains('show')) return;
+    var t = document.querySelector(a.getAttribute('href'));
+    if (!t || !window.jQuery) return;
+    e.preventDefault(); e.stopPropagation();
+    nav.classList.remove('show');
+    var tog = document.querySelector('.navbar-toggler');
+    if (tog) { tog.classList.add('collapsed'); tog.setAttribute('aria-expanded', 'false'); }
+    var y = t.getBoundingClientRect().top + window.pageYOffset - 70;
+    window.jQuery('html, body').animate({ scrollTop: y }, 500);
+  }, true);
+})();

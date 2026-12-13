@@ -253,3 +253,6 @@ h1.big-4:before{color:rgba(224,165,38,.06)}
   .heading-section h1.big,.heading-section h1.big.big-2{font-size:42px!important;top:24px;margin-top:-21px}
   #about-section .heading-section h1.big{left:5px;width:160px}
 }
+
+/* Navigation must sit above the hero (its avatar area overlaps the nav and was swallowing clicks) */
+.ftco-navbar-light,.ftco-navbar-light.scrolled,.ftco-navbar-light.awake{z-index:1000!important}
