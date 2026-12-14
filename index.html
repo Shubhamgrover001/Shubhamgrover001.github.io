@@ -24,7 +24,7 @@
     <link rel="stylesheet" href="css/hero-anim.css?v=20261211a">
     <link rel="stylesheet" href="css/ai-bg.css?v=20261112d">
     <link rel="stylesheet" href="css/polish.css?v=20261211a">
-    <link rel="stylesheet" href="css/theme-tech.css?v=20261214a">
+    <link rel="stylesheet" href="css/theme-tech.css?v=20261214c">
 
 
 
@@ -57,7 +57,7 @@
 
 .skill-mf .progress .progress-bar {
   height: .7rem;
-  background-color: #3B82F6;
+  background-color: var(--p-accent);
 }
 
 
@@ -115,11 +115,11 @@
   font-size: 12px;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: #3B82F6;
+  color: var(--p-accent);
   margin-bottom: 8px;
 }
 .proj-card .heading, .proj-card .heading a { font-size: 20px; color: #fff; }
-.proj-card .heading a:hover { color: #3B82F6; }
+.proj-card .heading a:hover { color: var(--p-accent); }
 .resume-wrap ul { padding-left: 18px; }
 
 /* project image zoom effect */
@@ -137,6 +137,7 @@
 </style>
 
 
+  <script>try{if(localStorage.getItem('palette')==='teal')document.documentElement.setAttribute('data-palette','teal')}catch(e){}</script>
   </head>
   <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
 	  
@@ -628,7 +629,7 @@
 		  <div class="row">
 			<div class="col-md-12 text-center">
   
-			  <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart" style="color:#3B82F6" aria-hidden="true"></i> by <a href="https://github.com/Shubhamgrover001" target="_blank" rel="noopener">Shubham Grover</a>.</p>
+			  <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart" style="color:var(--p-accent)" aria-hidden="true"></i> by <a href="https://github.com/Shubhamgrover001" target="_blank" rel="noopener">Shubham Grover</a>.</p>
 			</div>
 		  </div>
 		</div>
@@ -654,8 +655,15 @@
   
   <script src="js/main.js"></script>
   <script src="js/scroll-motion.js?v=20261213a"></script>
-  <script src="js/ai-bg.js?v=20261211a"></script>
+  <script src="js/ai-bg.js?v=20261214b"></script>
   <script src="js/counter.js?v=20261112d"></script>
     
+  <button type="button" class="palette-switch" id="paletteSwitch" aria-label="Switch colour theme"><i></i><span id="paletteLabel">Blue</span></button>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById('paletteSwitch'),l=document.getElementById('paletteLabel');
+function sync(){var t=r.getAttribute('data-palette')==='teal';l.textContent=t?'Teal':'Blue';b.setAttribute('aria-pressed',t)}
+b.addEventListener('click',function(){var t=r.getAttribute('data-palette')==='teal';if(t)r.removeAttribute('data-palette');else r.setAttribute('data-palette','teal');
+try{localStorage.setItem('palette',t?'blue':'teal')}catch(e){}sync();window.dispatchEvent(new Event('palettechange'))});sync()})();
+</script>
   </body>
 </html>

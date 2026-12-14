@@ -6,7 +6,9 @@
   var ctx = canvas.getContext('2d');
   var section = canvas.parentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var YELLOW = '224,165,38', BLUE = '200,134,13';
+  var YELLOW = '59,130,246', BLUE = '29,78,216';
+  function readPalette() { var cs = getComputedStyle(document.documentElement); YELLOW = (cs.getPropertyValue('--p-accent-rgb') || YELLOW).trim(); BLUE = (cs.getPropertyValue('--p-primary-rgb') || BLUE).trim(); }
+  readPalette(); window.addEventListener('palettechange', readPalette);
   var GLYPHS = ['0', '1', 'AI', '{ }', '</>', 'PASS', '200', 'LLM', 'QA', 'SQL', 'ML', 'assert'];
 
   var W = 0, H = 0, dpr = 1, layers = [], edges = [], pulses = [], glyphs = [];
