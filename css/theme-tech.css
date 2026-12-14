@@ -275,3 +275,7 @@ h1.big-4:before{color:rgba(var(--p-accent-rgb),.06)}
 .palette-switch:hover{border-color:var(--p-light)}
 .palette-switch i{width:16px;height:16px;border-radius:50%;display:inline-block;background:linear-gradient(135deg,var(--p-primary),var(--p-accent) 60%,var(--p-light));border:1px solid rgba(255,255,255,.4)}
 @media(max-width:576px){.palette-switch span{display:none}.palette-switch{padding:10px}}
+
+/* Menu button must stay readable in every state (it turned black-on-dark when the bar was scrolled) */
+.navbar-toggler,.ftco-navbar-light .navbar-toggler,.ftco-navbar-light.scrolled .navbar-toggler,.ftco-navbar-light.awake .navbar-toggler{color:var(--p-white)!important;opacity:1;border-color:rgba(var(--p-accent-rgb),.55)!important}
+.navbar-toggler:hover,.navbar-toggler:focus{color:var(--p-light)!important}
