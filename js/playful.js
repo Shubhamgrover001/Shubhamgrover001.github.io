@@ -7,19 +7,6 @@
   /* footer year */
   var yr = $('#year'); if (yr) yr.textContent = new Date().getFullYear();
 
-  /* theme switch */
-  (function () {
-    var r = document.documentElement, b = $('#paletteSwitch'), l = $('#paletteLabel');
-    function sync() { var t = r.getAttribute('data-palette') === 'teal'; l.textContent = t ? 'Teal' : 'Blue'; b.setAttribute('aria-pressed', t); }
-    b.addEventListener('click', function () {
-      var t = r.getAttribute('data-palette') === 'teal';
-      if (t) r.removeAttribute('data-palette'); else r.setAttribute('data-palette', 'teal');
-      try { localStorage.setItem('palette', t ? 'blue' : 'teal'); } catch (e) {}
-      sync();
-    });
-    sync();
-  })();
-
   /* nav: mobile menu + active section */
   var nav = $('#nav'), menuBtn = $('#menuBtn');
   function setMenu(open) { nav.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', open); }
